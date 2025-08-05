@@ -1,0 +1,122 @@
+body {
+  background-color: rgb(255, 255, 255);
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.pic {
+  background-image: url('img/ordinateur-digital.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 600px;
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 20px;
+  position: relative;
+  
+}
+
+nav a {
+  margin-left: 15px;
+  font-weight: bold;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+ li a {
+  display: inline-block;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+li a:hover {
+  transform: scale(1.1);
+  color: rgb(75, 218, 187) !important;
+}
+.logo-img{
+    width: 50px;
+    height: 50px;
+    box-shadow: 3px 2px 8px  rgb(75, 218, 187);
+    border-radius: 25px;
+    
+    
+}
+.para{
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 35px;
+    position: absolute;
+    max-width: 90%;
+    top: 32%;
+    color: white;
+    
+
+
+}
+.para2{
+    color: white;
+    font-size: 16px;
+    font-style: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 25px;
+}
+.pro h2{
+    color: #eeeeee;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.pro p{
+    color: white;
+}
+.section{
+    background-color: rgb(93, 165, 150);
+    border-radius: 10px;
+}
+.img{
+    box-shadow: 2px 2px 10px black;
+    border-radius: 10px;
+}
+.services-section {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-family: 'Georgia', serif;
+}
+
+.service-box {
+  background-color: #e6f4f1;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow:2px 2px 10px black ;
+}
+
+.service-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 3px 20px rgba(0,0,0,0.2);
+  color: white;
+  background-color: rgb(93, 165, 150);
+}
+h4{
+    font-family:'Georgia', serif ;
+}
+.footer {
+  background-color: rgb(93, 165, 150);
+  color: white;
+  margin-top: 10px;
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.footer a:hover {
+  color: #fefae0;
+}
+
+
